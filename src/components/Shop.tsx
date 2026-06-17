@@ -7,7 +7,7 @@ const artworks = [
     medium: 'Acrylic on Canvas',
     size: '100x100 cm',
     price: 'Rp 1.000.000',
-    src: '/images/simfony-Sunyi.jpg',
+    src: '/images/simfony-sunyi.jpg',
     soldOut: true,
   },
   {
@@ -242,7 +242,7 @@ export default function Shop() {
         {/* FOOTER */}
         <p className="mt-14 text-center text-sm text-white/30">
           Pengiriman ke seluruh Indonesia maupun International •
-          Custom order tersedia
+          Custom order tersedia 
         </p>
 
       </div>
